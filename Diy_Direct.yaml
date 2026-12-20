@@ -32,3 +32,7 @@ payload:
   - DOMAIN-SUFFIX,centurygames.net
   - DOMAIN-SUFFIX,chosenonegames.com
   - DOMAIN-SUFFIX,ilivedata.com
+
+#  鉴片影视播放源直连
+  - DOMAIN-SUFFIX,dibgrt.com
+
