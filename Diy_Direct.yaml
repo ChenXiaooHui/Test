@@ -34,5 +34,6 @@ payload:
   - DOMAIN-SUFFIX,ilivedata.com
 
 #  鉴片影视播放源直连
+  - DOMAIN-SUFFIX,jianpian.com
+  - DOMAIN-SUFFIX,jianpian.tv
   - DOMAIN-SUFFIX,dibgrt.com
-
