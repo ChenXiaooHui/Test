@@ -4,6 +4,4 @@ payload:
 
 #  阻止WPS Office连接激活认证服务器
   - DOMAIN-SUFFIX,snauth.wps.cn
-
-#  阻止Hot Virtual Keyboard连接激活认证服务器
-  - DOMAIN-SUFFIX,comfortsoftware.com
+  
